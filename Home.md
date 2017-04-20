@@ -10,5 +10,6 @@ Topics include:
 3.  Best practices in machine learning (bias/variance theory; innovation process in machine learning and AI).
 
 S/W or tools : Octave/Matlab
+
 Duration : 10 Weeks
 
