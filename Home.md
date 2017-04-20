@@ -2,7 +2,7 @@
 
 ## This is collection of Learning Materials for Neural Networks, Machine Learning, Deep Learning, Computer Vision and Scientific Journals for the same.
 
-**Neural Networks**
+**Machine Learning**
 The best place for absolute beginners is the Prof. Andrew Ng's online course. [Machine Learning - Stanford-Coursera](https://www.coursera.org/learn/machine-learning).
 Topics include: 
 1.  Supervised learning (parametric/non-parametric algorithms, support vector machines, kernels, neural networks).
